@@ -24,3 +24,4 @@ uv run pre-commit install                           # bramka przed każdym commi
 
 CI/CD: `.github/workflows/ci.yml`. Każdy push i PR: Ruff, mypy, pytest. Push na `main`: strona katalogu na GitHub Pages.
 W swoim forku: zakładka Actions → włącz workflowy; Settings → Pages → Source: GitHub Actions.
+
