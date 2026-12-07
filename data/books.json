@@ -5,5 +5,6 @@
   {"isbn": "978-0-201-63361-0", "title": "Design Patterns", "author": "Gamma, Erich", "copies": 1},
   {"isbn": "978-0-316-03770-9", "title": "Ghost in the Wires",
  "author": "Mitnick, Kevin", "copies": 1},
-  {"isbn": "978-1-4165-0778-9", "title": "The Cuckoo's Egg", "author": "Stoll, Clifford", "copies": 1}
+  {"isbn": "978-1-4165-0778-9", "title": "The Cuckoo's Egg", "author": "Stoll, Clifford", "copies": 1},
+  {"isbn": "978-83-246-3607-6", "title": "Sieci komputerowe i intersieci", "author": "Comer, Douglas", "copies": 2}
 ]
