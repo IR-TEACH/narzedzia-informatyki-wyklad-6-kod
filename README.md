@@ -1,6 +1,6 @@
 # MiniLib
 
-Mała biblioteka: katalog książek, czytelnicy, przypomnienia o zwrocie.
+Mała biblioteka MiniLib: katalog książek, czytelnicy, przypomnienia o zwrocie.
 
 Uruchomienie:
 
