@@ -14,7 +14,7 @@ PAGE = Template(
 <body>
 <h1>Katalog książek MiniLib</h1>
 <table>
-<tr><th>Tytuł</th><th>Autor</th><th>Egz.</th></tr>
+<tr><th>Tytuł</th><th>Autor</th><th>Wolne egz.</th></tr>
 {% for b in books %}<tr><td>{{ b.title }}</td><td>{{ b.author }}</td><td>{{ b.copies }}</td></tr>
 {% endfor %}</table>
 <p>Zaktualizowano: {{ now }}</p>
