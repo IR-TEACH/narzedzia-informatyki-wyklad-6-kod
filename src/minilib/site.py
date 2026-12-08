@@ -31,7 +31,7 @@ def build(out: str = "site/index.html", books: str = "data/books.json") -> None:
         now=f"{datetime.now(ZoneInfo('Europe/Warsaw')):%Y-%m-%d %H:%M}",
     )
     Path(out).parent.mkdir(exist_ok=True)
-    Path(out).write_text(html)
+    Path(out).write_text(html, encoding="utf-8")
 
 
 if __name__ == "__main__":
