@@ -23,3 +23,8 @@ def test_copies_default_to_one():
 def test_wrong_check_digit_raises():
     with pytest.raises(ValueError):
         Book("978-0-13-235088-5", "Clean Code", "Martin, Robert")
+
+
+def test_negative_copies_raises():
+    with pytest.raises(ValueError):
+        Book("978-0-13-235088-4", "Clean Code", "Martin, Robert", copies=-1)
