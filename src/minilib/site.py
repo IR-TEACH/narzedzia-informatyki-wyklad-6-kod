@@ -2,6 +2,7 @@
 
 from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from jinja2 import Template
 
@@ -27,7 +28,7 @@ def build(out: str = "site/index.html", books: str = "data/books.json") -> None:
     library = Library.from_file(books)
     html = PAGE.render(
         books=sorted(library.books, key=lambda b: b.title),
-        now=f"{datetime.now():%Y-%m-%d %H:%M}",
+        now=f"{datetime.now(ZoneInfo('Europe/Warsaw')):%Y-%m-%d %H:%M}",
     )
     Path(out).parent.mkdir(exist_ok=True)
     Path(out).write_text(html)
